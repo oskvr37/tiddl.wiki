@@ -3,7 +3,7 @@
 | Key               | Example                   | Comment                                                       |
 | ----------------- | ------------------------- | ------------------------------------------------------------- |
 | `id`              | 20556797                  | id on Tidal                                                   |
-| `title`           | Money Trees               |                                                               |
+| `title`           | Money Trees               | title (version)                                               |
 | `version`         | remix                     | version of track, optional                                    |
 | `artist`          | Kendrick Lamar            |                                                               |
 | `artists`         | Kendrick Lamar, Jay Rock  |                                                               |
